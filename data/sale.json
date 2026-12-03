@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T22:19:06+00:00",
+  "generated_at": "2026-12-03T04:19:04+00:00",
   "kind": "sale",
   "subscriptions": [
     {
       "id": "sub-1787050187051",
       "name": "三重 4房以上",
       "group": "三重",
-      "fetched": 18,
-      "unique_added": 18
+      "fetched": 16,
+      "unique_added": 16
     }
   ],
   "report": {
@@ -16,6 +16,50 @@
     "removed": []
   },
   "listings": {
+    "20944671": {
+      "listing_id": "20944671",
+      "title": "🏠現成房東🔥電梯4房4衛｜長期滿租｜低總價收租宅",
+      "url": "https://sale.591.com.tw/home/house/detail/2/20944671.html",
+      "image": "https://img2.591.com.tw/house/2026/09/21/178998395824574908.jpg!400x300.jpg",
+      "region": "新北市",
+      "district": "三重區",
+      "community": null,
+      "address": "下竹圍街",
+      "kind_name": "住宅",
+      "shape_name": "電梯大樓",
+      "rooms": 4,
+      "halls": null,
+      "baths": 4,
+      "size_ping": 24.07,
+      "main_area": 18.01,
+      "floor": "5F",
+      "total_floor": "7F",
+      "total_price": 1588.0,
+      "unit_price": 65.97,
+      "unit_price_text": "65.97萬/坪",
+      "houseage": 32,
+      "has_carport": false,
+      "cart_model": null,
+      "poster_name": "仲介吳先生",
+      "posted_at": "2026-10-14",
+      "updated_rel": "50天前",
+      "is_down_price": false,
+      "first_seen": "2026-10-14",
+      "last_seen": "2026-12-03",
+      "status": "active",
+      "subscription_id": "sub-1787050187051",
+      "groups": [
+        "三重"
+      ],
+      "price_history": [
+        {
+          "date": "2026-10-14",
+          "price": 1588.0
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
     "21130311": {
       "listing_id": "21130311",
       "title": "二重國小華廈五套房",
@@ -45,7 +89,7 @@
       "updated_rel": "40天前",
       "is_down_price": false,
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -60,55 +104,11 @@
       "missing_count": 0,
       "watched": false
     },
-    "20944671": {
-      "listing_id": "20944671",
-      "title": "🏠現成房東🔥電梯4房4衛｜長期滿租｜低總價收租宅",
-      "url": "https://sale.591.com.tw/home/house/detail/2/20944671.html",
-      "image": "https://img1.591.com.tw/house/2026/09/21/178998395824574908.jpg!400x300.jpg",
-      "region": "新北市",
-      "district": "三重區",
-      "community": null,
-      "address": "下竹圍街",
-      "kind_name": "住宅",
-      "shape_name": "電梯大樓",
-      "rooms": 4,
-      "halls": null,
-      "baths": 4,
-      "size_ping": 24.07,
-      "main_area": 18.01,
-      "floor": "5F",
-      "total_floor": "7F",
-      "total_price": 1588.0,
-      "unit_price": 65.97,
-      "unit_price_text": "65.97萬/坪",
-      "houseage": 32,
-      "has_carport": false,
-      "cart_model": null,
-      "poster_name": "仲介吳先生",
-      "posted_at": "2026-10-14",
-      "updated_rel": "50天前",
-      "is_down_price": false,
-      "first_seen": "2026-10-14",
-      "last_seen": "2026-12-02",
-      "status": "active",
-      "subscription_id": "sub-1787050187051",
-      "groups": [
-        "三重"
-      ],
-      "price_history": [
-        {
-          "date": "2026-10-14",
-          "price": 1588.0
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
     "21079130": {
       "listing_id": "21079130",
       "title": "🎖️卓悅聯盟🎖️菜寮站四房華廈(供不同格局)",
       "url": "https://sale.591.com.tw/home/house/detail/2/21079130.html",
-      "image": "https://img1.591.com.tw/video/cover/2026-08-27/3223893.png!1000x.water2.png",
+      "image": "https://img2.591.com.tw/video/cover/2026-08-27/3223893.png!1000x.water2.png",
       "region": "新北市",
       "district": "三重區",
       "community": "三鈴大廈",
@@ -133,7 +133,7 @@
       "updated_rel": "2天前",
       "is_down_price": false,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -181,7 +181,7 @@
       "updated_rel": "5天前",
       "is_down_price": false,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -225,7 +225,7 @@
       "updated_rel": "34天前",
       "is_down_price": false,
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -269,7 +269,7 @@
       "updated_rel": "47天前",
       "is_down_price": false,
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -288,7 +288,7 @@
       "listing_id": "20781220",
       "title": "M402菜寮挑高漂亮4房",
       "url": "https://sale.591.com.tw/home/house/detail/2/20781220.html",
-      "image": "https://img2.591.com.tw/house/2026/02/01/176994088060315205.jpg!400x300.jpg",
+      "image": "https://img1.591.com.tw/house/2026/02/01/176994088060315205.jpg!400x300.jpg",
       "region": "新北市",
       "district": "三重區",
       "community": "三重第一站",
@@ -310,10 +310,10 @@
       "cart_model": null,
       "poster_name": "仲介值班人員",
       "posted_at": "2026-08-23",
-      "updated_rel": "7小時前",
+      "updated_rel": "20分鐘前",
       "is_down_price": true,
       "first_seen": "2026-08-24",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -361,7 +361,7 @@
       "updated_rel": "106天前",
       "is_down_price": false,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -380,7 +380,7 @@
       "listing_id": "21213637",
       "title": "【二重國小】好收租高投報五套房電梯華夏",
       "url": "https://sale.591.com.tw/home/house/detail/2/21213637.html",
-      "image": "https://img2.591.com.tw/house/2026/08/21/178728808642507103.jpg!400x300.jpg",
+      "image": "https://img1.591.com.tw/house/2026/08/21/178728808642507103.jpg!400x300.jpg",
       "region": "新北市",
       "district": "三重區",
       "community": "福田公園",
@@ -402,10 +402,10 @@
       "cart_model": null,
       "poster_name": "仲介馮健豪",
       "posted_at": "2026-11-07",
-      "updated_rel": "7小時前",
+      "updated_rel": "13小時前",
       "is_down_price": false,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -446,10 +446,10 @@
       "cart_model": null,
       "poster_name": "仲介曾莉萍",
       "posted_at": "2026-11-04",
-      "updated_rel": "29天前",
+      "updated_rel": "30天前",
       "is_down_price": false,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -493,7 +493,7 @@
       "updated_rel": "16天前",
       "is_down_price": false,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -512,7 +512,7 @@
       "listing_id": "20685124",
       "title": "不用2000萬❗️三和國中旁🔥稀有露台電梯四房車",
       "url": "https://sale.591.com.tw/home/house/detail/2/20685124.html",
-      "image": "https://img1.591.com.tw/house/2025/12/01/176456652316308607.jpg!400x300.jpg",
+      "image": "https://img2.591.com.tw/house/2025/12/01/176456652316308607.jpg!400x300.jpg",
       "region": "新北市",
       "district": "三重區",
       "community": "三和福邸",
@@ -537,7 +537,7 @@
       "updated_rel": "119天前",
       "is_down_price": false,
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -556,7 +556,7 @@
       "listing_id": "20747930",
       "title": "三重第一廣場溪尾街1樓住商兩用可登記公司✅出價就談✅",
       "url": "https://sale.591.com.tw/home/house/detail/2/20747930.html",
-      "image": "https://img1.591.com.tw/house/2026/07/12/178382999941197403.jpg!400x300.jpg",
+      "image": "https://img2.591.com.tw/house/2026/07/12/178382999941197403.jpg!400x300.jpg",
       "region": "新北市",
       "district": "三重區",
       "community": "第一廣場",
@@ -581,7 +581,7 @@
       "updated_rel": "108天前",
       "is_down_price": false,
       "first_seen": "2026-08-19",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -600,7 +600,7 @@
       "listing_id": "21049477",
       "title": "一橋進台北！台北橋捷運花園大廈｜魔術挑高大4房",
       "url": "https://sale.591.com.tw/home/house/detail/2/21049477.html",
-      "image": "https://img1.591.com.tw/house/2026/11/28/179586731232373106.jpg!fit.1000x.water2.jpg",
+      "image": "https://img2.591.com.tw/house/2026/11/28/179586731232373106.jpg!fit.1000x.water2.jpg",
       "region": "新北市",
       "district": "三重區",
       "community": "台北橋花園",
@@ -625,7 +625,7 @@
       "updated_rel": "55天前",
       "is_down_price": true,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -666,10 +666,10 @@
       "cart_model": null,
       "poster_name": "仲介劉子謙",
       "posted_at": "2026-10-12",
-      "updated_rel": "52天前",
+      "updated_rel": "53天前",
       "is_down_price": false,
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -713,7 +713,7 @@
       "updated_rel": "24天前",
       "is_down_price": false,
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "status": "active",
       "subscription_id": "sub-1787050187051",
       "groups": [
@@ -758,7 +758,7 @@
       "is_down_price": false,
       "first_seen": "2026-11-15",
       "last_seen": "2026-12-02",
-      "status": "active",
+      "status": "missing",
       "subscription_id": "sub-1787050187051",
       "groups": [
         "三重"
@@ -769,7 +769,7 @@
           "price": 2500.0
         }
       ],
-      "missing_count": 0,
+      "missing_count": 1,
       "watched": false
     },
     "21293048": {
@@ -802,7 +802,7 @@
       "is_down_price": false,
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-02",
-      "status": "active",
+      "status": "missing",
       "subscription_id": "sub-1787050187051",
       "groups": [
         "三重"
@@ -813,7 +813,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 0,
+      "missing_count": 1,
       "watched": false
     },
     "21225152": {
@@ -857,7 +857,7 @@
           "price": 1998.0
         }
       ],
-      "missing_count": 5,
+      "missing_count": 6,
       "watched": false
     },
     "21162845": {
@@ -901,7 +901,7 @@
           "price": 2200.0
         }
       ],
-      "missing_count": 8,
+      "missing_count": 9,
       "watched": false
     },
     "20996205": {
@@ -945,7 +945,7 @@
           "price": 1998.0
         }
       ],
-      "missing_count": 11,
+      "missing_count": 12,
       "watched": false
     },
     "20781205": {
@@ -989,7 +989,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 17,
+      "missing_count": 18,
       "watched": false
     },
     "21280716": {
@@ -1033,7 +1033,7 @@
           "price": 1998.0
         }
       ],
-      "missing_count": 17,
+      "missing_count": 18,
       "watched": false
     },
     "21101779": {
@@ -1077,7 +1077,7 @@
           "price": 1438.0
         }
       ],
-      "missing_count": 38,
+      "missing_count": 39,
       "watched": false
     },
     "20949418": {
@@ -1121,7 +1121,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 40,
+      "missing_count": 41,
       "watched": false
     },
     "21191500": {
@@ -1165,7 +1165,7 @@
           "price": 2388.0
         }
       ],
-      "missing_count": 44,
+      "missing_count": 45,
       "watched": false
     },
     "21155406": {
@@ -1209,7 +1209,7 @@
           "price": 2480.0
         }
       ],
-      "missing_count": 48,
+      "missing_count": 49,
       "watched": false
     },
     "20928460": {
@@ -1253,7 +1253,7 @@
           "price": 2388.0
         }
       ],
-      "missing_count": 48,
+      "missing_count": 49,
       "watched": false
     },
     "20927912": {
@@ -1297,7 +1297,7 @@
           "price": 2388.0
         }
       ],
-      "missing_count": 48,
+      "missing_count": 49,
       "watched": false
     },
     "20881560": {
@@ -1341,7 +1341,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 65,
+      "missing_count": 66,
       "watched": false
     },
     "20865841": {
@@ -1389,7 +1389,7 @@
           "price": 1999.0
         }
       ],
-      "missing_count": 72,
+      "missing_count": 73,
       "watched": false
     },
     "20854772": {
@@ -1433,7 +1433,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 76,
+      "missing_count": 77,
       "watched": false
     },
     "20841132": {
@@ -1477,7 +1477,7 @@
           "price": 2500.0
         }
       ],
-      "missing_count": 80,
+      "missing_count": 81,
       "watched": false
     },
     "20491125": {
@@ -1521,7 +1521,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 86,
+      "missing_count": 87,
       "watched": false
     },
     "21018013": {
@@ -1565,7 +1565,7 @@
           "price": 1999.0
         }
       ],
-      "missing_count": 89,
+      "missing_count": 90,
       "watched": false
     },
     "20801529": {
@@ -1609,7 +1609,7 @@
           "price": 1499.0
         }
       ],
-      "missing_count": 102,
+      "missing_count": 103,
       "watched": false
     },
     "20785444": {
@@ -1653,7 +1653,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 115,
+      "missing_count": 116,
       "watched": false
     },
     "20350164": {
@@ -1697,7 +1697,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 126,
+      "missing_count": 127,
       "watched": false
     },
     "20783598": {
@@ -1741,7 +1741,7 @@
           "price": 2498.0
         }
       ],
-      "missing_count": 130,
+      "missing_count": 131,
       "watched": false
     },
     "20760518": {
@@ -1785,7 +1785,7 @@
           "price": 1860.0
         }
       ],
-      "missing_count": 133,
+      "missing_count": 134,
       "watched": false
     },
     "20760541": {
@@ -1829,7 +1829,7 @@
           "price": 1798.0
         }
       ],
-      "missing_count": 133,
+      "missing_count": 134,
       "watched": false
     },
     "20746921": {
@@ -1873,7 +1873,7 @@
           "price": 1438.0
         }
       ],
-      "missing_count": 142,
+      "missing_count": 143,
       "watched": false
     },
     "20897088": {
@@ -1917,7 +1917,7 @@
           "price": 1458.0
         }
       ],
-      "missing_count": 148,
+      "missing_count": 149,
       "watched": false
     },
     "20739199": {
@@ -1965,7 +1965,7 @@
           "price": 2068.0
         }
       ],
-      "missing_count": 149,
+      "missing_count": 150,
       "watched": false
     },
     "20752411": {
@@ -2009,7 +2009,7 @@
           "price": 2198.0
         }
       ],
-      "missing_count": 155,
+      "missing_count": 156,
       "watched": false
     },
     "20722670": {
@@ -2053,7 +2053,7 @@
           "price": 1798.0
         }
       ],
-      "missing_count": 156,
+      "missing_count": 157,
       "watched": false
     },
     "20716764": {
@@ -2101,7 +2101,7 @@
           "price": 2068.0
         }
       ],
-      "missing_count": 160,
+      "missing_count": 161,
       "watched": false
     },
     "20712528": {
@@ -2157,7 +2157,7 @@
           "price": 2080.0
         }
       ],
-      "missing_count": 161,
+      "missing_count": 162,
       "watched": false
     },
     "20894069": {
@@ -2201,7 +2201,7 @@
           "price": 2500.0
         }
       ],
-      "missing_count": 164,
+      "missing_count": 165,
       "watched": false
     },
     "20509447": {
@@ -2245,7 +2245,7 @@
           "price": 2200.0
         }
       ],
-      "missing_count": 169,
+      "missing_count": 170,
       "watched": false
     },
     "20900824": {
@@ -2289,7 +2289,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 169,
+      "missing_count": 170,
       "watched": false
     },
     "20689723": {
@@ -2333,7 +2333,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 172,
+      "missing_count": 173,
       "watched": false
     },
     "20693722": {
@@ -2377,7 +2377,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 172,
+      "missing_count": 173,
       "watched": false
     },
     "20682666": {
@@ -2425,7 +2425,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 176,
+      "missing_count": 177,
       "watched": false
     },
     "20678527": {
@@ -2469,7 +2469,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 178,
+      "missing_count": 179,
       "watched": false
     },
     "20672500": {
@@ -2513,7 +2513,7 @@
           "price": 2500.0
         }
       ],
-      "missing_count": 182,
+      "missing_count": 183,
       "watched": false
     },
     "20679197": {
@@ -2557,7 +2557,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 191,
+      "missing_count": 192,
       "watched": false
     },
     "20639574": {
@@ -2601,7 +2601,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 198,
+      "missing_count": 199,
       "watched": false
     },
     "20638616": {
@@ -2645,7 +2645,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 200,
+      "missing_count": 201,
       "watched": false
     },
     "20633979": {
@@ -2693,7 +2693,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 202,
+      "missing_count": 203,
       "watched": false
     },
     "20886610": {
@@ -2737,7 +2737,7 @@
           "price": 1798.0
         }
       ],
-      "missing_count": 205,
+      "missing_count": 206,
       "watched": false
     },
     "20615531": {
@@ -2781,7 +2781,7 @@
           "price": 2280.0
         }
       ],
-      "missing_count": 206,
+      "missing_count": 207,
       "watched": false
     },
     "20282066": {
@@ -2825,7 +2825,7 @@
           "price": 2498.0
         }
       ],
-      "missing_count": 214,
+      "missing_count": 215,
       "watched": false
     },
     "20788045": {
@@ -2869,7 +2869,7 @@
           "price": 1438.0
         }
       ],
-      "missing_count": 222,
+      "missing_count": 223,
       "watched": false
     },
     "20594634": {
@@ -2913,7 +2913,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 229,
+      "missing_count": 230,
       "watched": false
     },
     "20246875": {
@@ -2961,7 +2961,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 236,
+      "missing_count": 237,
       "watched": false
     },
     "20568007": {
@@ -3005,7 +3005,7 @@
           "price": 1798.0
         }
       ],
-      "missing_count": 248,
+      "missing_count": 249,
       "watched": false
     },
     "20222621": {
@@ -3049,7 +3049,7 @@
           "price": 2098.0
         }
       ],
-      "missing_count": 250,
+      "missing_count": 251,
       "watched": false
     },
     "20555900": {
@@ -3093,7 +3093,7 @@
           "price": 2198.0
         }
       ],
-      "missing_count": 255,
+      "missing_count": 256,
       "watched": false
     },
     "20622268": {
@@ -3137,7 +3137,7 @@
           "price": 2498.0
         }
       ],
-      "missing_count": 272,
+      "missing_count": 273,
       "watched": false
     },
     "20523251": {
@@ -3181,7 +3181,7 @@
           "price": 2188.0
         }
       ],
-      "missing_count": 275,
+      "missing_count": 276,
       "watched": false
     },
     "20510021": {
@@ -3225,7 +3225,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 283,
+      "missing_count": 284,
       "watched": false
     },
     "20510910": {
@@ -3269,7 +3269,7 @@
           "price": 1980.0
         }
       ],
-      "missing_count": 283,
+      "missing_count": 284,
       "watched": false
     },
     "20526228": {
@@ -3313,7 +3313,7 @@
           "price": 2498.0
         }
       ],
-      "missing_count": 293,
+      "missing_count": 294,
       "watched": false
     },
     "20130917": {
@@ -3357,7 +3357,7 @@
           "price": 1798.0
         }
       ],
-      "missing_count": 305,
+      "missing_count": 306,
       "watched": false
     },
     "20474210": {
@@ -3401,7 +3401,7 @@
           "price": 1860.0
         }
       ],
-      "missing_count": 305,
+      "missing_count": 306,
       "watched": false
     },
     "20453800": {
@@ -3445,7 +3445,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 307,
+      "missing_count": 308,
       "watched": false
     },
     "20472391": {
@@ -3489,7 +3489,7 @@
           "price": 2198.0
         }
       ],
-      "missing_count": 307,
+      "missing_count": 308,
       "watched": false
     },
     "20451125": {
@@ -3533,7 +3533,7 @@
           "price": 1998.0
         }
       ],
-      "missing_count": 318,
+      "missing_count": 319,
       "watched": false
     },
     "20450190": {
@@ -3577,7 +3577,7 @@
           "price": 1499.0
         }
       ],
-      "missing_count": 319,
+      "missing_count": 320,
       "watched": false
     },
     "20438638": {
@@ -3621,7 +3621,7 @@
           "price": 1860.0
         }
       ],
-      "missing_count": 327,
+      "missing_count": 328,
       "watched": false
     },
     "20428122": {
@@ -3665,7 +3665,7 @@
           "price": 1438.0
         }
       ],
-      "missing_count": 334,
+      "missing_count": 335,
       "watched": false
     },
     "20249750": {
@@ -3709,7 +3709,7 @@
           "price": 2280.0
         }
       ],
-      "missing_count": 338,
+      "missing_count": 339,
       "watched": false
     },
     "20420512": {
@@ -3753,7 +3753,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 342,
+      "missing_count": 343,
       "watched": false
     },
     "20420421": {
@@ -3797,7 +3797,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 342,
+      "missing_count": 343,
       "watched": false
     }
   }
