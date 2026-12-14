@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-14T04:47:41+00:00",
+  "generated_at": "2026-12-14T05:47:40+00:00",
   "kind": "rent",
   "subscriptions": [
     {
       "id": "sub-001",
       "name": "新北 板橋・三重・蘆洲・新莊 4房",
       "group": "我",
-      "fetched": 84,
-      "unique_added": 84
+      "fetched": 7,
+      "unique_added": 7
     },
     {
       "id": "sub-002",
       "name": "台北 松山・信義・大安・南港 4房",
       "group": "我",
-      "fetched": 10,
-      "unique_added": 10
+      "fetched": 2,
+      "unique_added": 2
     },
     {
       "id": "sub-003",
       "name": "台北 士林・中山・大同・中正・萬華 4房",
       "group": "我",
-      "fetched": 18,
-      "unique_added": 18
+      "fetched": 2,
+      "unique_added": 2
     },
     {
       "id": "sub-004",
       "name": "台北 北投・南港・文山 4房",
       "group": "我",
-      "fetched": 15,
-      "unique_added": 15
+      "fetched": 3,
+      "unique_added": 3
     }
   ],
   "report": {
@@ -37,6 +37,602 @@
     "removed": []
   },
   "listings": {
+    "C366667": {
+      "listing_id": "C366667",
+      "source": "sinyi",
+      "title": "生活大國面河景四房",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C366667",
+      "image": "https://res.sinyi.com.tw/rent/C366667/smallimg/A.JPG",
+      "region": "新北市",
+      "district": "汐止區",
+      "street": "福德一路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 45.9,
+      "floor": "4",
+      "total_floor": "16",
+      "price": 38000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 38000,
+      "tags": [],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/12/07 10:41",
+      "posted_at": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "status": "active",
+      "subscription_id": "sub-001",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-07",
+          "price": 38000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "C358039": {
+      "listing_id": "C358039",
+      "source": "sinyi",
+      "title": "近捷運新整理華廈四房",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C358039",
+      "image": "https://res.sinyi.com.tw/rent/C358039/smallimg/A.JPG",
+      "region": "新北市",
+      "district": "新莊區",
+      "street": "中正路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 39.32,
+      "floor": "2",
+      "total_floor": "6",
+      "price": 30000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 30000,
+      "tags": [],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/11/29 20:48",
+      "posted_at": "2026-11-29",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-14",
+      "status": "active",
+      "subscription_id": "sub-001",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-27",
+          "price": 30000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "C358699": {
+      "listing_id": "C358699",
+      "source": "sinyi",
+      "title": "花園新象大空間",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C358699",
+      "image": "https://res.sinyi.com.tw/rent/C358699/smallimg/A.JPG",
+      "region": "新北市",
+      "district": "蘆洲區",
+      "street": "水湳街",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 70.76,
+      "floor": "5",
+      "total_floor": "13",
+      "price": 45000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 45000,
+      "tags": [],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/11/15 13:50",
+      "posted_at": "2026-11-15",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-14",
+      "status": "active",
+      "subscription_id": "sub-001",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-27",
+          "price": 45000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "C365187": {
+      "listing_id": "C365187",
+      "source": "sinyi",
+      "title": "長虹大鎮大空間美屋況",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C365187",
+      "image": "https://res.sinyi.com.tw/rent/C365187/smallimg/A.JPG",
+      "region": "新北市",
+      "district": "汐止區",
+      "street": "福德二路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 52.76,
+      "floor": "9",
+      "total_floor": "15",
+      "price": 46300,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 46300,
+      "tags": [
+        "可租補"
+      ],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/11/12 17:40",
+      "posted_at": "2026-11-12",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-14",
+      "status": "active",
+      "subscription_id": "sub-001",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-27",
+          "price": 46300
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "C364451": {
+      "listing_id": "C364451",
+      "source": "sinyi",
+      "title": "帝國新都心電梯四房",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C364451",
+      "image": "https://res.sinyi.com.tw/rent/C364451/smallimg/A.JPG",
+      "region": "新北市",
+      "district": "蘆洲區",
+      "street": "九芎街",
+      "community": "帝國新都心",
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 41.9,
+      "floor": "2",
+      "total_floor": "7",
+      "price": 33000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 33000,
+      "tags": [],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/11/07 23:35",
+      "posted_at": "2026-11-07",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-14",
+      "status": "active",
+      "subscription_id": "sub-001",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-27",
+          "price": 33000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "C348619": {
+      "listing_id": "C348619",
+      "source": "sinyi",
+      "title": "邊間集賢大第５房",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C348619",
+      "image": "https://res.sinyi.com.tw/rent/C348619/smallimg/A.JPG",
+      "region": "新北市",
+      "district": "蘆洲區",
+      "street": "集賢路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 5,
+      "halls": 1,
+      "baths": 2,
+      "size_ping": 52.64,
+      "floor": "4",
+      "total_floor": "12",
+      "price": 39000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 39000,
+      "tags": [],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/10/13 11:45",
+      "posted_at": "2026-10-13",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-14",
+      "status": "active",
+      "subscription_id": "sub-001",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-27",
+          "price": 39000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "hb-gOT23135": {
+      "listing_id": "hb-gOT23135",
+      "source": "hb",
+      "title": "丹鳳雙鳳生源優質機能4房車",
+      "url": "https://www.hbhousing.com.tw/detail?sn=gOT23135",
+      "image": "https://img.great-home.com.tw/pictures/H212%2fH212OT23135a.jpg?1797227579",
+      "region": "新北市",
+      "district": "新莊區",
+      "street": "雙鳳路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 50.84,
+      "floor": "9",
+      "total_floor": "14",
+      "price": 32000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 32000,
+      "tags": [
+        "捷運-丹鳳",
+        "大樓"
+      ],
+      "poster_type": "住商不動產",
+      "poster_name": null,
+      "updated_rel": null,
+      "posted_at": null,
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-14",
+      "status": "active",
+      "subscription_id": "sub-001",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-27",
+          "price": 32000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "C366581": {
+      "listing_id": "C366581",
+      "source": "sinyi",
+      "title": "北醫電梯管理四房",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C366581",
+      "image": "https://res.sinyi.com.tw/rent/C366581/smallimg/A.JPG",
+      "region": "台北市",
+      "district": "信義區",
+      "street": "吳興街",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 43.29,
+      "floor": "2",
+      "total_floor": "17",
+      "price": 39000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 39000,
+      "tags": [],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/11/09 17:57",
+      "posted_at": "2026-11-09",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-14",
+      "status": "active",
+      "subscription_id": "sub-002",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-27",
+          "price": 39000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "C363969": {
+      "listing_id": "C363969",
+      "source": "sinyi",
+      "title": "南京三民捷運四房美宅",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C363969",
+      "image": "https://res.sinyi.com.tw/rent/C363969/smallimg/A.JPG",
+      "region": "台北市",
+      "district": "松山區",
+      "street": "南京東路五段",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 36.7,
+      "floor": "12",
+      "total_floor": "14",
+      "price": 49500,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 49500,
+      "tags": [],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/09/01 13:42",
+      "posted_at": "2026-09-01",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-14",
+      "status": "active",
+      "subscription_id": "sub-002",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-27",
+          "price": 49500
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "C363612": {
+      "listing_id": "C363612",
+      "source": "sinyi",
+      "title": "幸運花園八樓住辦",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C363612",
+      "image": "https://res.sinyi.com.tw/rent/C363612/smallimg/A.JPG",
+      "region": "台北市",
+      "district": "中山區",
+      "street": "龍江路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 5,
+      "halls": 1,
+      "baths": 1,
+      "size_ping": 48.16,
+      "floor": "8",
+      "total_floor": "14",
+      "price": 45000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 45000,
+      "tags": [],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/12/03 19:38",
+      "posted_at": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-14",
+      "status": "active",
+      "subscription_id": "sub-003",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-03",
+          "price": 45000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "C362670": {
+      "listing_id": "C362670",
+      "source": "sinyi",
+      "title": "＊綠樹圓山電梯四房大陽台",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C362670",
+      "image": "https://res.sinyi.com.tw/rent/C362670/smallimg/A.JPG",
+      "region": "台北市",
+      "district": "中山區",
+      "street": "通北街",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 3,
+      "baths": 2,
+      "size_ping": 49.54,
+      "floor": "2",
+      "total_floor": "9",
+      "price": 45000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 45000,
+      "tags": [],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/11/28 00:00",
+      "posted_at": "2026-11-28",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-14",
+      "status": "active",
+      "subscription_id": "sub-003",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-28",
+          "price": 45000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "C358730": {
+      "listing_id": "C358730",
+      "source": "sinyi",
+      "title": "優質四房坡平車位稀有釋出",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C358730",
+      "image": "https://res.sinyi.com.tw/rent/C358730/smallimg/A.JPG",
+      "region": "台北市",
+      "district": "文山區",
+      "street": "興隆路四段",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 60.96,
+      "floor": "13",
+      "total_floor": "14",
+      "price": 50000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 50000,
+      "tags": [
+        "可租補",
+        "可設籍"
+      ],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/12/12 09:11",
+      "posted_at": "2026-12-12",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-14",
+      "status": "active",
+      "subscription_id": "sub-004",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-08",
+          "price": 50000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "C363578": {
+      "listing_id": "C363578",
+      "source": "sinyi",
+      "title": "致遠公園旁電梯四房",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C363578",
+      "image": "https://res.sinyi.com.tw/rent/C363578/smallimg/A.JPG",
+      "region": "台北市",
+      "district": "北投區",
+      "street": "致遠一路二段",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 56.23,
+      "floor": "4",
+      "total_floor": "8",
+      "price": 50000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 50000,
+      "tags": [],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/11/06 20:17",
+      "posted_at": "2026-11-06",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-14",
+      "status": "active",
+      "subscription_id": "sub-004",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-27",
+          "price": 50000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "C363184": {
+      "listing_id": "C363184",
+      "source": "sinyi",
+      "title": "薇閣優質四房電梯",
+      "url": "https://www.sinyi.com.tw/rent/houseno/C363184",
+      "image": "https://res.sinyi.com.tw/rent/C363184/smallimg/A.JPG",
+      "region": "台北市",
+      "district": "北投區",
+      "street": "長壽路",
+      "community": null,
+      "kind_name": "整層住家",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 53.35,
+      "floor": "2",
+      "total_floor": "8",
+      "price": 36000,
+      "extra_fee": 0,
+      "fee_included": [],
+      "total_monthly": 36000,
+      "tags": [],
+      "poster_type": "信義房屋",
+      "poster_name": null,
+      "updated_rel": "2026/07/20 18:39",
+      "posted_at": "2026-07-20",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-14",
+      "status": "active",
+      "subscription_id": "sub-004",
+      "groups": [
+        "我"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-27",
+          "price": 36000
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
     "22510782": {
       "listing_id": "22510782",
       "title": "嘉暘/高樓層四房/近捷運三重站菜寮站",
@@ -3904,305 +4500,6 @@
       "missing_count": 0,
       "watched": false
     },
-    "C366667": {
-      "listing_id": "C366667",
-      "source": "sinyi",
-      "title": "生活大國面河景四房",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C366667",
-      "image": "https://res.sinyi.com.tw/rent/C366667/smallimg/A.JPG",
-      "region": "新北市",
-      "district": "汐止區",
-      "street": "福德一路",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 2,
-      "size_ping": 45.9,
-      "floor": "4",
-      "total_floor": "16",
-      "price": 38000,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 38000,
-      "tags": [],
-      "poster_type": "信義房屋",
-      "poster_name": null,
-      "updated_rel": "2026/12/07 10:41",
-      "posted_at": "2026-12-07",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-14",
-      "status": "active",
-      "subscription_id": "sub-001",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-12-07",
-          "price": 38000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "C358039": {
-      "listing_id": "C358039",
-      "source": "sinyi",
-      "title": "近捷運新整理華廈四房",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C358039",
-      "image": "https://res.sinyi.com.tw/rent/C358039/smallimg/A.JPG",
-      "region": "新北市",
-      "district": "新莊區",
-      "street": "中正路",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 2,
-      "size_ping": 39.32,
-      "floor": "2",
-      "total_floor": "6",
-      "price": 30000,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 30000,
-      "tags": [],
-      "poster_type": "信義房屋",
-      "poster_name": null,
-      "updated_rel": "2026/11/29 20:48",
-      "posted_at": "2026-11-29",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-14",
-      "status": "active",
-      "subscription_id": "sub-001",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-27",
-          "price": 30000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "C358699": {
-      "listing_id": "C358699",
-      "source": "sinyi",
-      "title": "花園新象大空間",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C358699",
-      "image": "https://res.sinyi.com.tw/rent/C358699/smallimg/A.JPG",
-      "region": "新北市",
-      "district": "蘆洲區",
-      "street": "水湳街",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 2,
-      "size_ping": 70.76,
-      "floor": "5",
-      "total_floor": "13",
-      "price": 45000,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 45000,
-      "tags": [],
-      "poster_type": "信義房屋",
-      "poster_name": null,
-      "updated_rel": "2026/11/15 13:50",
-      "posted_at": "2026-11-15",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-14",
-      "status": "active",
-      "subscription_id": "sub-001",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-27",
-          "price": 45000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "C365187": {
-      "listing_id": "C365187",
-      "source": "sinyi",
-      "title": "長虹大鎮大空間美屋況",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C365187",
-      "image": "https://res.sinyi.com.tw/rent/C365187/smallimg/A.JPG",
-      "region": "新北市",
-      "district": "汐止區",
-      "street": "福德二路",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 2,
-      "size_ping": 52.76,
-      "floor": "9",
-      "total_floor": "15",
-      "price": 46300,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 46300,
-      "tags": [
-        "可租補"
-      ],
-      "poster_type": "信義房屋",
-      "poster_name": null,
-      "updated_rel": "2026/11/12 17:40",
-      "posted_at": "2026-11-12",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-14",
-      "status": "active",
-      "subscription_id": "sub-001",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-27",
-          "price": 46300
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "C364451": {
-      "listing_id": "C364451",
-      "source": "sinyi",
-      "title": "帝國新都心電梯四房",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C364451",
-      "image": "https://res.sinyi.com.tw/rent/C364451/smallimg/A.JPG",
-      "region": "新北市",
-      "district": "蘆洲區",
-      "street": "九芎街",
-      "community": "帝國新都心",
-      "kind_name": "整層住家",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 2,
-      "size_ping": 41.9,
-      "floor": "2",
-      "total_floor": "7",
-      "price": 33000,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 33000,
-      "tags": [],
-      "poster_type": "信義房屋",
-      "poster_name": null,
-      "updated_rel": "2026/11/07 23:35",
-      "posted_at": "2026-11-07",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-14",
-      "status": "active",
-      "subscription_id": "sub-001",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-27",
-          "price": 33000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "C348619": {
-      "listing_id": "C348619",
-      "source": "sinyi",
-      "title": "邊間集賢大第５房",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C348619",
-      "image": "https://res.sinyi.com.tw/rent/C348619/smallimg/A.JPG",
-      "region": "新北市",
-      "district": "蘆洲區",
-      "street": "集賢路",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 5,
-      "halls": 1,
-      "baths": 2,
-      "size_ping": 52.64,
-      "floor": "4",
-      "total_floor": "12",
-      "price": 39000,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 39000,
-      "tags": [],
-      "poster_type": "信義房屋",
-      "poster_name": null,
-      "updated_rel": "2026/10/13 11:45",
-      "posted_at": "2026-10-13",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-14",
-      "status": "active",
-      "subscription_id": "sub-001",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-27",
-          "price": 39000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "hb-gOT23135": {
-      "listing_id": "hb-gOT23135",
-      "source": "hb",
-      "title": "丹鳳雙鳳生源優質機能4房車",
-      "url": "https://www.hbhousing.com.tw/detail?sn=gOT23135",
-      "image": "https://img.great-home.com.tw/pictures/H212%2fH212OT23135a.jpg?1797223685",
-      "region": "新北市",
-      "district": "新莊區",
-      "street": "雙鳳路",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 2,
-      "size_ping": 50.84,
-      "floor": "9",
-      "total_floor": "14",
-      "price": 32000,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 32000,
-      "tags": [
-        "捷運-丹鳳",
-        "大樓"
-      ],
-      "poster_type": "住商不動產",
-      "poster_name": null,
-      "updated_rel": null,
-      "posted_at": null,
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-14",
-      "status": "active",
-      "subscription_id": "sub-001",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-27",
-          "price": 32000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
     "22500204": {
       "listing_id": "22500204",
       "title": "南京三民站,屋況佳,採光好,生活機能強",
@@ -4601,90 +4898,6 @@
         {
           "date": "2026-12-01",
           "price": 47000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "C366581": {
-      "listing_id": "C366581",
-      "source": "sinyi",
-      "title": "北醫電梯管理四房",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C366581",
-      "image": "https://res.sinyi.com.tw/rent/C366581/smallimg/A.JPG",
-      "region": "台北市",
-      "district": "信義區",
-      "street": "吳興街",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 2,
-      "size_ping": 43.29,
-      "floor": "2",
-      "total_floor": "17",
-      "price": 39000,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 39000,
-      "tags": [],
-      "poster_type": "信義房屋",
-      "poster_name": null,
-      "updated_rel": "2026/11/09 17:57",
-      "posted_at": "2026-11-09",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-14",
-      "status": "active",
-      "subscription_id": "sub-002",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-27",
-          "price": 39000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "C363969": {
-      "listing_id": "C363969",
-      "source": "sinyi",
-      "title": "南京三民捷運四房美宅",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C363969",
-      "image": "https://res.sinyi.com.tw/rent/C363969/smallimg/A.JPG",
-      "region": "台北市",
-      "district": "松山區",
-      "street": "南京東路五段",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 2,
-      "size_ping": 36.7,
-      "floor": "12",
-      "total_floor": "14",
-      "price": 49500,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 49500,
-      "tags": [],
-      "poster_type": "信義房屋",
-      "poster_name": null,
-      "updated_rel": "2026/09/01 13:42",
-      "posted_at": "2026-09-01",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-14",
-      "status": "active",
-      "subscription_id": "sub-002",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-27",
-          "price": 49500
         }
       ],
       "missing_count": 0,
@@ -5486,90 +5699,6 @@
       "missing_count": 0,
       "watched": false
     },
-    "C363612": {
-      "listing_id": "C363612",
-      "source": "sinyi",
-      "title": "幸運花園八樓住辦",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C363612",
-      "image": "https://res.sinyi.com.tw/rent/C363612/smallimg/A.JPG",
-      "region": "台北市",
-      "district": "中山區",
-      "street": "龍江路",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 5,
-      "halls": 1,
-      "baths": 1,
-      "size_ping": 48.16,
-      "floor": "8",
-      "total_floor": "14",
-      "price": 45000,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 45000,
-      "tags": [],
-      "poster_type": "信義房屋",
-      "poster_name": null,
-      "updated_rel": "2026/12/03 19:38",
-      "posted_at": "2026-12-03",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-14",
-      "status": "active",
-      "subscription_id": "sub-003",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-12-03",
-          "price": 45000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "C362670": {
-      "listing_id": "C362670",
-      "source": "sinyi",
-      "title": "＊綠樹圓山電梯四房大陽台",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C362670",
-      "image": "https://res.sinyi.com.tw/rent/C362670/smallimg/A.JPG",
-      "region": "台北市",
-      "district": "中山區",
-      "street": "通北街",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 4,
-      "halls": 3,
-      "baths": 2,
-      "size_ping": 49.54,
-      "floor": "2",
-      "total_floor": "9",
-      "price": 45000,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 45000,
-      "tags": [],
-      "poster_type": "信義房屋",
-      "poster_name": null,
-      "updated_rel": "2026/11/28 00:00",
-      "posted_at": "2026-11-28",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-14",
-      "status": "active",
-      "subscription_id": "sub-003",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-28",
-          "price": 45000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
     "22498032": {
       "listing_id": "22498032",
       "title": "🔥MRT唭哩岸站🔥超美無敵景觀｜大4房｜家庭首選",
@@ -6166,135 +6295,6 @@
       "missing_count": 0,
       "watched": false
     },
-    "C358730": {
-      "listing_id": "C358730",
-      "source": "sinyi",
-      "title": "優質四房坡平車位稀有釋出",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C358730",
-      "image": "https://res.sinyi.com.tw/rent/C358730/smallimg/A.JPG",
-      "region": "台北市",
-      "district": "文山區",
-      "street": "興隆路四段",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 2,
-      "size_ping": 60.96,
-      "floor": "13",
-      "total_floor": "14",
-      "price": 50000,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 50000,
-      "tags": [
-        "可租補",
-        "可設籍"
-      ],
-      "poster_type": "信義房屋",
-      "poster_name": null,
-      "updated_rel": "2026/12/12 09:11",
-      "posted_at": "2026-12-12",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-14",
-      "status": "active",
-      "subscription_id": "sub-004",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-12-08",
-          "price": 50000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "C363578": {
-      "listing_id": "C363578",
-      "source": "sinyi",
-      "title": "致遠公園旁電梯四房",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C363578",
-      "image": "https://res.sinyi.com.tw/rent/C363578/smallimg/A.JPG",
-      "region": "台北市",
-      "district": "北投區",
-      "street": "致遠一路二段",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 2,
-      "size_ping": 56.23,
-      "floor": "4",
-      "total_floor": "8",
-      "price": 50000,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 50000,
-      "tags": [],
-      "poster_type": "信義房屋",
-      "poster_name": null,
-      "updated_rel": "2026/11/06 20:17",
-      "posted_at": "2026-11-06",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-14",
-      "status": "active",
-      "subscription_id": "sub-004",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-27",
-          "price": 50000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "C363184": {
-      "listing_id": "C363184",
-      "source": "sinyi",
-      "title": "薇閣優質四房電梯",
-      "url": "https://www.sinyi.com.tw/rent/houseno/C363184",
-      "image": "https://res.sinyi.com.tw/rent/C363184/smallimg/A.JPG",
-      "region": "台北市",
-      "district": "北投區",
-      "street": "長壽路",
-      "community": null,
-      "kind_name": "整層住家",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 2,
-      "size_ping": 53.35,
-      "floor": "2",
-      "total_floor": "8",
-      "price": 36000,
-      "extra_fee": 0,
-      "fee_included": [],
-      "total_monthly": 36000,
-      "tags": [],
-      "poster_type": "信義房屋",
-      "poster_name": null,
-      "updated_rel": "2026/07/20 18:39",
-      "posted_at": "2026-07-20",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-14",
-      "status": "active",
-      "subscription_id": "sub-004",
-      "groups": [
-        "我"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-27",
-          "price": 36000
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
     "22468229": {
       "listing_id": "22468229",
       "title": "近捷運菜寮站【超值4房】可租補台水電@可伙@垃圾集中@管理員",
@@ -6432,7 +6432,7 @@
           "price": 48000
         }
       ],
-      "missing_count": 21,
+      "missing_count": 22,
       "watched": false
     },
     "22445974": {
@@ -7232,7 +7232,7 @@
           "price": 43000
         }
       ],
-      "missing_count": 66,
+      "missing_count": 67,
       "watched": false
     },
     "22336648": {
@@ -8170,7 +8170,7 @@
           "price": 50000
         }
       ],
-      "missing_count": 120,
+      "missing_count": 121,
       "watched": false
     },
     "22439284": {
