@@ -1,70 +1,71 @@
 {
-  "generated_at": "2026-12-22T04:19:12+00:00",
+  "generated_at": "2026-12-22T10:19:10+00:00",
   "kind": "sale",
   "subscriptions": [
     {
       "id": "sub-1787050187051",
       "name": "三重 4房以上",
       "group": "三重",
-      "fetched": 17,
-      "unique_added": 17
+      "fetched": 16,
+      "unique_added": 16
     }
   ],
   "report": {
-    "new": [],
+    "new": [
+      {
+        "listing_id": "21378941",
+        "title": "4房2廳2衛➕2498萬/44.03坪",
+        "url": "https://sale.591.com.tw/home/house/detail/2/21378941.html",
+        "image": "https://img1.591.com.tw/house/2026/12/16/179741505564579900.jpg!1000x.water2.jpg",
+        "region": "新北市",
+        "district": "三重區",
+        "community": "太平洋花園",
+        "address": "三和路四段20巷",
+        "kind_name": "住宅",
+        "shape_name": "電梯大樓",
+        "rooms": 4,
+        "halls": 2,
+        "baths": 2,
+        "size_ping": 44.03,
+        "main_area": 25.86,
+        "floor": "5F",
+        "total_floor": "17F",
+        "total_price": 2498.0,
+        "unit_price": 62.08,
+        "unit_price_text": "62.08萬/坪",
+        "houseage": 28,
+        "has_carport": true,
+        "cart_model": "機械式",
+        "poster_name": "仲介胡僑珆",
+        "posted_at": "2026-12-06",
+        "updated_rel": "3小時前",
+        "is_down_price": false,
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22",
+        "status": "active",
+        "subscription_id": "sub-1787050187051",
+        "groups": [
+          "三重"
+        ],
+        "price_history": [
+          {
+            "date": "2026-12-22",
+            "price": 2498.0
+          }
+        ],
+        "missing_count": 0,
+        "watched": false
+      }
+    ],
     "price_drop": [],
     "removed": []
   },
   "listings": {
-    "21130311": {
-      "listing_id": "21130311",
-      "title": "二重國小華廈五套房",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21130311.html",
-      "image": "https://img1.591.com.tw/house/2026/06/20/178195137583002108.jpg!400x300.jpg",
-      "region": "新北市",
-      "district": "三重區",
-      "community": null,
-      "address": "三民街",
-      "kind_name": "住宅",
-      "shape_name": "電梯大樓",
-      "rooms": 5,
-      "halls": null,
-      "baths": 5,
-      "size_ping": 28.56,
-      "main_area": 19.63,
-      "floor": "4F",
-      "total_floor": "7F",
-      "total_price": 1588.0,
-      "unit_price": 55.6,
-      "unit_price_text": "55.6萬/坪",
-      "houseage": 28,
-      "has_carport": false,
-      "cart_model": null,
-      "poster_name": "仲介黃秀雲",
-      "posted_at": "2026-10-24",
-      "updated_rel": "59天前",
-      "is_down_price": false,
-      "first_seen": "2026-10-24",
-      "last_seen": "2026-12-22",
-      "status": "active",
-      "subscription_id": "sub-1787050187051",
-      "groups": [
-        "三重"
-      ],
-      "price_history": [
-        {
-          "date": "2026-10-24",
-          "price": 1588.0
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
     "21443275": {
       "listing_id": "21443275",
       "title": "🏠現成房東🔥電梯4房4衛｜長期滿租｜低總價收租宅",
       "url": "https://sale.591.com.tw/home/house/detail/2/21443275.html",
-      "image": "https://img1.591.com.tw/house/2026/09/21/178998395824574908.jpg!400x300.jpg",
+      "image": "https://img2.591.com.tw/house/2026/09/21/178998395824574908.jpg!400x300.jpg",
       "region": "新北市",
       "district": "三重區",
       "community": null,
@@ -86,7 +87,7 @@
       "cart_model": null,
       "poster_name": "仲介吳先生",
       "posted_at": "2026-12-17",
-      "updated_rel": "5天前",
+      "updated_rel": "6天前",
       "is_down_price": false,
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-22",
@@ -98,6 +99,50 @@
       "price_history": [
         {
           "date": "2026-12-17",
+          "price": 1588.0
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "21130311": {
+      "listing_id": "21130311",
+      "title": "二重國小華廈五套房",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21130311.html",
+      "image": "https://img2.591.com.tw/house/2026/06/20/178195137583002108.jpg!400x300.jpg",
+      "region": "新北市",
+      "district": "三重區",
+      "community": null,
+      "address": "三民街",
+      "kind_name": "住宅",
+      "shape_name": "電梯大樓",
+      "rooms": 5,
+      "halls": null,
+      "baths": 5,
+      "size_ping": 28.56,
+      "main_area": 19.63,
+      "floor": "4F",
+      "total_floor": "7F",
+      "total_price": 1588.0,
+      "unit_price": 55.6,
+      "unit_price_text": "55.6萬/坪",
+      "houseage": 28,
+      "has_carport": false,
+      "cart_model": null,
+      "poster_name": "仲介黃秀雲",
+      "posted_at": "2026-10-24",
+      "updated_rel": "60天前",
+      "is_down_price": false,
+      "first_seen": "2026-10-24",
+      "last_seen": "2026-12-22",
+      "status": "active",
+      "subscription_id": "sub-1787050187051",
+      "groups": [
+        "三重"
+      ],
+      "price_history": [
+        {
+          "date": "2026-10-24",
           "price": 1588.0
         }
       ],
@@ -130,7 +175,7 @@
       "cart_model": null,
       "poster_name": "仲介許鈴英",
       "posted_at": "2026-10-14",
-      "updated_rel": "2小時前",
+      "updated_rel": "8小時前",
       "is_down_price": false,
       "first_seen": "2026-10-14",
       "last_seen": "2026-12-22",
@@ -156,7 +201,7 @@
       "listing_id": "21192147",
       "title": "永慶曾莉萍🔥公車一站即到台北四房🔥",
       "url": "https://sale.591.com.tw/home/house/detail/2/21192147.html",
-      "image": "https://img1.591.com.tw/video/cover/2026-11-04/3306282.png!1000x.water2.png",
+      "image": "https://img2.591.com.tw/video/cover/2026-11-04/3306282.png!1000x.water2.png",
       "region": "新北市",
       "district": "三重區",
       "community": "台北甲天廈",
@@ -200,7 +245,7 @@
       "listing_id": "21017998",
       "title": "捷運台北橋電梯邊間4房車-昱",
       "url": "https://sale.591.com.tw/home/house/detail/2/21017998.html",
-      "image": "https://img2.591.com.tw/house/2026/07/25/178496828065401401.jpg!400x300.jpg",
+      "image": "https://img1.591.com.tw/house/2026/07/25/178496828065401401.jpg!400x300.jpg",
       "region": "新北市",
       "district": "三重區",
       "community": "無社區",
@@ -222,7 +267,7 @@
       "cart_model": "機械式",
       "poster_name": "仲介王先生",
       "posted_at": "2026-10-30",
-      "updated_rel": "53天前",
+      "updated_rel": "54天前",
       "is_down_price": false,
       "first_seen": "2026-10-30",
       "last_seen": "2026-12-22",
@@ -266,7 +311,7 @@
       "cart_model": "機械式",
       "poster_name": "仲介呂浩郡",
       "posted_at": "2026-09-09",
-      "updated_rel": "24天前",
+      "updated_rel": "25天前",
       "is_down_price": false,
       "first_seen": "2026-11-19",
       "last_seen": "2026-12-22",
@@ -284,11 +329,11 @@
       "missing_count": 0,
       "watched": false
     },
-    "21432047": {
-      "listing_id": "21432047",
-      "title": "捷運電梯4房車",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21432047.html",
-      "image": "https://img1.591.com.tw/house/2026/12/15/179731687092762304.jpg!400x300.jpg",
+    "21378941": {
+      "listing_id": "21378941",
+      "title": "4房2廳2衛➕2498萬/44.03坪",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21378941.html",
+      "image": "https://img1.591.com.tw/house/2026/12/16/179741505564579900.jpg!1000x.water2.jpg",
       "region": "新北市",
       "district": "三重區",
       "community": "太平洋花園",
@@ -299,20 +344,20 @@
       "halls": 2,
       "baths": 2,
       "size_ping": 44.03,
-      "main_area": 0.0,
+      "main_area": 25.86,
       "floor": "5F",
       "total_floor": "17F",
       "total_price": 2498.0,
-      "unit_price": 56.73,
-      "unit_price_text": "56.73萬/坪",
+      "unit_price": 62.08,
+      "unit_price_text": "62.08萬/坪",
       "houseage": 28,
       "has_carport": true,
-      "cart_model": null,
-      "poster_name": "仲介值班人員",
-      "posted_at": "2026-12-15",
-      "updated_rel": "7天前",
+      "cart_model": "機械式",
+      "poster_name": "仲介胡僑珆",
+      "posted_at": "2026-12-06",
+      "updated_rel": "3小時前",
       "is_down_price": false,
-      "first_seen": "2026-12-15",
+      "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "status": "active",
       "subscription_id": "sub-1787050187051",
@@ -321,8 +366,52 @@
       ],
       "price_history": [
         {
-          "date": "2026-12-15",
+          "date": "2026-12-22",
           "price": 2498.0
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "21177192": {
+      "listing_id": "21177192",
+      "title": "【三蘆團隊】菜寮捷運電梯四套房",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21177192.html",
+      "image": "https://img2.591.com.tw/house/2026/10/07/179136240537065306.jpg!400x300.jpg",
+      "region": "新北市",
+      "district": "三重區",
+      "community": "台北新都會三期",
+      "address": "重安街",
+      "kind_name": "住宅",
+      "shape_name": "電梯大樓",
+      "rooms": 4,
+      "halls": null,
+      "baths": 4,
+      "size_ping": 27.85,
+      "main_area": 18.65,
+      "floor": "3F",
+      "total_floor": "14F",
+      "total_price": 1680.0,
+      "unit_price": 60.32,
+      "unit_price_text": "60.32萬/坪",
+      "houseage": 30,
+      "has_carport": false,
+      "cart_model": null,
+      "poster_name": "仲介楊佳穎",
+      "posted_at": "2026-11-02",
+      "updated_rel": "6小時前",
+      "is_down_price": false,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-22",
+      "status": "active",
+      "subscription_id": "sub-1787050187051",
+      "groups": [
+        "三重"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-16",
+          "price": 1680.0
         }
       ],
       "missing_count": 0,
@@ -332,7 +421,7 @@
       "listing_id": "21366089",
       "title": "近天台、台北橋捷運站✨光興街(鼎佳)喜歡適合才重要✨找又嘉",
       "url": "https://sale.591.com.tw/home/house/detail/2/21366089.html",
-      "image": "https://img1.591.com.tw/house/2026/04/01/177502628582072503.jpg!400x300.jpg",
+      "image": "https://img2.591.com.tw/house/2026/04/01/177502628582072503.jpg!400x300.jpg",
       "region": "新北市",
       "district": "三重區",
       "community": "光興街",
@@ -354,7 +443,7 @@
       "cart_model": null,
       "poster_name": "仲介葉又嘉",
       "posted_at": "2026-12-03",
-      "updated_rel": "13小時前",
+      "updated_rel": "19小時前",
       "is_down_price": false,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-22",
@@ -372,11 +461,99 @@
       "missing_count": 0,
       "watched": false
     },
+    "21213637": {
+      "listing_id": "21213637",
+      "title": "【二重國小】好收租高投報五套房電梯華夏",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21213637.html",
+      "image": "https://img2.591.com.tw/house/2026/08/21/178728808642507103.jpg!400x300.jpg",
+      "region": "新北市",
+      "district": "三重區",
+      "community": "福田公園",
+      "address": "三民街",
+      "kind_name": "住宅",
+      "shape_name": "電梯大樓",
+      "rooms": 5,
+      "halls": null,
+      "baths": 5,
+      "size_ping": 28.57,
+      "main_area": 19.63,
+      "floor": "4F",
+      "total_floor": "7F",
+      "total_price": 1588.0,
+      "unit_price": 55.58,
+      "unit_price_text": "55.58萬/坪",
+      "houseage": 28,
+      "has_carport": false,
+      "cart_model": null,
+      "poster_name": "仲介馮健豪",
+      "posted_at": "2026-11-07",
+      "updated_rel": "19小時前",
+      "is_down_price": false,
+      "first_seen": "2026-11-07",
+      "last_seen": "2026-12-22",
+      "status": "active",
+      "subscription_id": "sub-1787050187051",
+      "groups": [
+        "三重"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-07",
+          "price": 1588.0
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "21275643": {
+      "listing_id": "21275643",
+      "title": "台北星鑽🎖️邊間戶屋況佳電梯4房車🏆低公設",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21275643.html",
+      "image": "https://img2.591.com.tw/house/2026/11/17/179490675529542300.jpg!400x300.jpg",
+      "region": "新北市",
+      "district": "三重區",
+      "community": "台北星鑽",
+      "address": "環河南路",
+      "kind_name": "住宅",
+      "shape_name": "電梯大樓",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 41.6,
+      "main_area": 0.0,
+      "floor": "7F",
+      "total_floor": "12F",
+      "total_price": 1999.0,
+      "unit_price": 48.05,
+      "unit_price_text": "48.05萬/坪",
+      "houseage": 31,
+      "has_carport": true,
+      "cart_model": null,
+      "poster_name": "仲介值班人員",
+      "posted_at": "2026-11-17",
+      "updated_rel": "36天前",
+      "is_down_price": false,
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-22",
+      "status": "active",
+      "subscription_id": "sub-1787050187051",
+      "groups": [
+        "三重"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-17",
+          "price": 1999.0
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
     "20902984": {
       "listing_id": "20902984",
       "title": "🍀品客團隊｜三和夜市捷運三重國小站台北橋電梯四房車🔎阿翰",
       "url": "https://sale.591.com.tw/home/house/detail/2/20902984.html",
-      "image": "https://img1.591.com.tw/house/2026/12/03/179629378919957002.jpg!400x300.jpg",
+      "image": "https://img2.591.com.tw/house/2026/12/03/179629378919957002.jpg!400x300.jpg",
       "region": "新北市",
       "district": "三重區",
       "community": "宏泰戲苑",
@@ -416,231 +593,11 @@
       "missing_count": 0,
       "watched": false
     },
-    "21213637": {
-      "listing_id": "21213637",
-      "title": "【二重國小】好收租高投報五套房電梯華夏",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21213637.html",
-      "image": "https://img1.591.com.tw/house/2026/08/21/178728808642507103.jpg!400x300.jpg",
-      "region": "新北市",
-      "district": "三重區",
-      "community": "福田公園",
-      "address": "三民街",
-      "kind_name": "住宅",
-      "shape_name": "電梯大樓",
-      "rooms": 5,
-      "halls": null,
-      "baths": 5,
-      "size_ping": 28.57,
-      "main_area": 19.63,
-      "floor": "4F",
-      "total_floor": "7F",
-      "total_price": 1588.0,
-      "unit_price": 55.58,
-      "unit_price_text": "55.58萬/坪",
-      "houseage": 28,
-      "has_carport": false,
-      "cart_model": null,
-      "poster_name": "仲介馮健豪",
-      "posted_at": "2026-11-07",
-      "updated_rel": "13小時前",
-      "is_down_price": false,
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-12-22",
-      "status": "active",
-      "subscription_id": "sub-1787050187051",
-      "groups": [
-        "三重"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-07",
-          "price": 1588.0
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "21177192": {
-      "listing_id": "21177192",
-      "title": "【三蘆團隊】菜寮捷運電梯四套房",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21177192.html",
-      "image": "https://img2.591.com.tw/house/2026/10/07/179136240537065306.jpg!400x300.jpg",
-      "region": "新北市",
-      "district": "三重區",
-      "community": "台北新都會三期",
-      "address": "重安街",
-      "kind_name": "住宅",
-      "shape_name": "電梯大樓",
-      "rooms": 4,
-      "halls": null,
-      "baths": 4,
-      "size_ping": 27.85,
-      "main_area": 18.65,
-      "floor": "3F",
-      "total_floor": "14F",
-      "total_price": 1680.0,
-      "unit_price": 60.32,
-      "unit_price_text": "60.32萬/坪",
-      "houseage": 30,
-      "has_carport": false,
-      "cart_model": null,
-      "poster_name": "仲介楊佳穎",
-      "posted_at": "2026-11-02",
-      "updated_rel": "18小時前",
-      "is_down_price": false,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-22",
-      "status": "active",
-      "subscription_id": "sub-1787050187051",
-      "groups": [
-        "三重"
-      ],
-      "price_history": [
-        {
-          "date": "2026-12-16",
-          "price": 1680.0
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "21275643": {
-      "listing_id": "21275643",
-      "title": "台北星鑽🎖️邊間戶屋況佳電梯4房車🏆低公設",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21275643.html",
-      "image": "https://img1.591.com.tw/house/2026/11/17/179490675529542300.jpg!400x300.jpg",
-      "region": "新北市",
-      "district": "三重區",
-      "community": "台北星鑽",
-      "address": "環河南路",
-      "kind_name": "住宅",
-      "shape_name": "電梯大樓",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 2,
-      "size_ping": 41.6,
-      "main_area": 0.0,
-      "floor": "7F",
-      "total_floor": "12F",
-      "total_price": 1999.0,
-      "unit_price": 48.05,
-      "unit_price_text": "48.05萬/坪",
-      "houseage": 31,
-      "has_carport": true,
-      "cart_model": null,
-      "poster_name": "仲介值班人員",
-      "posted_at": "2026-11-17",
-      "updated_rel": "35天前",
-      "is_down_price": false,
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-12-22",
-      "status": "active",
-      "subscription_id": "sub-1787050187051",
-      "groups": [
-        "三重"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-17",
-          "price": 1999.0
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "21396783": {
-      "listing_id": "21396783",
-      "title": "不用2000萬❗️三和國中旁🔥稀有露台電梯四房車",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21396783.html",
-      "image": "https://img2.591.com.tw/house/2025/12/01/176456652316308607.jpg!400x300.jpg",
-      "region": "新北市",
-      "district": "三重區",
-      "community": "三和福邸",
-      "address": "自強路三段110巷",
-      "kind_name": "住宅",
-      "shape_name": "電梯大樓",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 2,
-      "size_ping": 47.22,
-      "main_area": 0.0,
-      "floor": "2F",
-      "total_floor": "8F",
-      "total_price": 1980.0,
-      "unit_price": 41.93,
-      "unit_price_text": "41.93萬/坪",
-      "houseage": 30,
-      "has_carport": true,
-      "cart_model": "機械式",
-      "poster_name": "仲介李奇佳",
-      "posted_at": "2026-12-09",
-      "updated_rel": "14天前",
-      "is_down_price": false,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-22",
-      "status": "active",
-      "subscription_id": "sub-1787050187051",
-      "groups": [
-        "三重"
-      ],
-      "price_history": [
-        {
-          "date": "2026-12-09",
-          "price": 1980.0
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "21405839": {
-      "listing_id": "21405839",
-      "title": "面綠地10樓大4房附車位",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21405839.html",
-      "image": "https://img2.591.com.tw/house/2026/12/11/179696592962548506.jpg!fit.1000x.water2.jpg",
-      "region": "新北市",
-      "district": "三重區",
-      "community": "麗寶團緣",
-      "address": "力行路一段",
-      "kind_name": "住宅",
-      "shape_name": "電梯大樓",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 2,
-      "size_ping": 43.95,
-      "main_area": 26.38,
-      "floor": "10F",
-      "total_floor": "12F",
-      "total_price": 2098.0,
-      "unit_price": 53.49,
-      "unit_price_text": "53.49萬/坪",
-      "houseage": 28,
-      "has_carport": true,
-      "cart_model": null,
-      "poster_name": "仲介鄭仲祐",
-      "posted_at": "2026-12-10",
-      "updated_rel": "12天前",
-      "is_down_price": false,
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-22",
-      "status": "active",
-      "subscription_id": "sub-1787050187051",
-      "groups": [
-        "三重"
-      ],
-      "price_history": [
-        {
-          "date": "2026-12-17",
-          "price": 2098.0
-        }
-      ],
-      "missing_count": 0,
-      "watched": false
-    },
     "21049477": {
       "listing_id": "21049477",
       "title": "一橋進台北！台北橋捷運花園大廈｜魔術挑高大4房",
       "url": "https://sale.591.com.tw/home/house/detail/2/21049477.html",
-      "image": "https://img1.591.com.tw/house/2026/11/28/179586731232373106.jpg!fit.1000x.water2.jpg",
+      "image": "https://img2.591.com.tw/house/2026/11/28/179586731232373106.jpg!fit.1000x.water2.jpg",
       "region": "新北市",
       "district": "三重區",
       "community": "台北橋花園",
@@ -680,6 +637,182 @@
       "missing_count": 0,
       "watched": false
     },
+    "21437937": {
+      "listing_id": "21437937",
+      "title": "*專任*三重｜三和國中站｜電梯四房（車位可租）",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21437937.html",
+      "image": "https://img2.591.com.tw/house/2026/06/10/178108316133948209.jpg!400x300.jpg",
+      "region": "新北市",
+      "district": "三重區",
+      "community": "麗寶團緣",
+      "address": "力行路一段",
+      "kind_name": "住宅",
+      "shape_name": "電梯大樓",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 3,
+      "size_ping": 35.42,
+      "main_area": 27.6,
+      "floor": "6F",
+      "total_floor": "12F",
+      "total_price": 2080.0,
+      "unit_price": 58.72,
+      "unit_price_text": "58.72萬/坪",
+      "houseage": 28,
+      "has_carport": false,
+      "cart_model": null,
+      "poster_name": "仲介劉子謙",
+      "posted_at": "2026-12-16",
+      "updated_rel": "7天前",
+      "is_down_price": false,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-22",
+      "status": "active",
+      "subscription_id": "sub-1787050187051",
+      "groups": [
+        "三重"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-16",
+          "price": 2080.0
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "21405839": {
+      "listing_id": "21405839",
+      "title": "面綠地10樓大4房附車位",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21405839.html",
+      "image": "https://img1.591.com.tw/house/2026/12/11/179696592962548506.jpg!fit.1000x.water2.jpg",
+      "region": "新北市",
+      "district": "三重區",
+      "community": "麗寶團緣",
+      "address": "力行路一段",
+      "kind_name": "住宅",
+      "shape_name": "電梯大樓",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 43.95,
+      "main_area": 26.38,
+      "floor": "10F",
+      "total_floor": "12F",
+      "total_price": 2098.0,
+      "unit_price": 53.49,
+      "unit_price_text": "53.49萬/坪",
+      "houseage": 28,
+      "has_carport": true,
+      "cart_model": null,
+      "poster_name": "仲介鄭仲祐",
+      "posted_at": "2026-12-10",
+      "updated_rel": "13天前",
+      "is_down_price": false,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-22",
+      "status": "active",
+      "subscription_id": "sub-1787050187051",
+      "groups": [
+        "三重"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-17",
+          "price": 2098.0
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "21396783": {
+      "listing_id": "21396783",
+      "title": "不用2000萬❗️三和國中旁🔥稀有露台電梯四房車",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21396783.html",
+      "image": "https://img1.591.com.tw/house/2025/12/01/176456652316308607.jpg!400x300.jpg",
+      "region": "新北市",
+      "district": "三重區",
+      "community": "三和福邸",
+      "address": "自強路三段110巷",
+      "kind_name": "住宅",
+      "shape_name": "電梯大樓",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 47.22,
+      "main_area": 0.0,
+      "floor": "2F",
+      "total_floor": "8F",
+      "total_price": 1980.0,
+      "unit_price": 41.93,
+      "unit_price_text": "41.93萬/坪",
+      "houseage": 30,
+      "has_carport": true,
+      "cart_model": "機械式",
+      "poster_name": "仲介李奇佳",
+      "posted_at": "2026-12-09",
+      "updated_rel": "14天前",
+      "is_down_price": false,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-22",
+      "status": "active",
+      "subscription_id": "sub-1787050187051",
+      "groups": [
+        "三重"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-09",
+          "price": 1980.0
+        }
+      ],
+      "missing_count": 0,
+      "watched": false
+    },
+    "21432047": {
+      "listing_id": "21432047",
+      "title": "捷運電梯4房車",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21432047.html",
+      "image": "https://img1.591.com.tw/house/2026/12/15/179731687092762304.jpg!400x300.jpg",
+      "region": "新北市",
+      "district": "三重區",
+      "community": "太平洋花園",
+      "address": "三和路四段20巷",
+      "kind_name": "住宅",
+      "shape_name": "電梯大樓",
+      "rooms": 4,
+      "halls": 2,
+      "baths": 2,
+      "size_ping": 44.03,
+      "main_area": 0.0,
+      "floor": "5F",
+      "total_floor": "17F",
+      "total_price": 2498.0,
+      "unit_price": 56.73,
+      "unit_price_text": "56.73萬/坪",
+      "houseage": 28,
+      "has_carport": true,
+      "cart_model": null,
+      "poster_name": "仲介值班人員",
+      "posted_at": "2026-12-15",
+      "updated_rel": "7天前",
+      "is_down_price": false,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-22",
+      "status": "missing",
+      "subscription_id": "sub-1787050187051",
+      "groups": [
+        "三重"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-15",
+          "price": 2498.0
+        }
+      ],
+      "missing_count": 1,
+      "watched": false
+    },
     "21227210": {
       "listing_id": "21227210",
       "title": "菜寮捷運站三重第一站挑高5米美麗4加1",
@@ -710,7 +843,7 @@
       "is_down_price": false,
       "first_seen": "2026-11-09",
       "last_seen": "2026-12-22",
-      "status": "active",
+      "status": "missing",
       "subscription_id": "sub-1787050187051",
       "groups": [
         "三重"
@@ -721,51 +854,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 0,
-      "watched": false
-    },
-    "21437937": {
-      "listing_id": "21437937",
-      "title": "*專任*三重｜三和國中站｜電梯四房（車位可租）",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21437937.html",
-      "image": "https://img2.591.com.tw/house/2026/06/10/178108316133948209.jpg!400x300.jpg",
-      "region": "新北市",
-      "district": "三重區",
-      "community": "麗寶團緣",
-      "address": "力行路一段",
-      "kind_name": "住宅",
-      "shape_name": "電梯大樓",
-      "rooms": 4,
-      "halls": 2,
-      "baths": 3,
-      "size_ping": 35.42,
-      "main_area": 27.6,
-      "floor": "6F",
-      "total_floor": "12F",
-      "total_price": 2080.0,
-      "unit_price": 58.72,
-      "unit_price_text": "58.72萬/坪",
-      "houseage": 28,
-      "has_carport": false,
-      "cart_model": null,
-      "poster_name": "仲介劉子謙",
-      "posted_at": "2026-12-16",
-      "updated_rel": "6天前",
-      "is_down_price": false,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-22",
-      "status": "active",
-      "subscription_id": "sub-1787050187051",
-      "groups": [
-        "三重"
-      ],
-      "price_history": [
-        {
-          "date": "2026-12-16",
-          "price": 2080.0
-        }
-      ],
-      "missing_count": 0,
+      "missing_count": 1,
       "watched": false
     },
     "21450444": {
@@ -809,7 +898,7 @@
           "price": 2498.0
         }
       ],
-      "missing_count": 7,
+      "missing_count": 8,
       "watched": false
     },
     "21116566": {
@@ -853,7 +942,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 9,
+      "missing_count": 10,
       "watched": false
     },
     "21262521": {
@@ -897,7 +986,7 @@
           "price": 2500.0
         }
       ],
-      "missing_count": 18,
+      "missing_count": 19,
       "watched": false
     },
     "21225152": {
@@ -941,7 +1030,7 @@
           "price": 1998.0
         }
       ],
-      "missing_count": 18,
+      "missing_count": 19,
       "watched": false
     },
     "21282311": {
@@ -985,7 +1074,7 @@
           "price": 1999.0
         }
       ],
-      "missing_count": 22,
+      "missing_count": 23,
       "watched": false
     },
     "21096564": {
@@ -1029,7 +1118,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 23,
+      "missing_count": 24,
       "watched": false
     },
     "20747930": {
@@ -1073,7 +1162,7 @@
           "price": 2400.0
         }
       ],
-      "missing_count": 26,
+      "missing_count": 27,
       "watched": false
     },
     "20944671": {
@@ -1117,7 +1206,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 34,
+      "missing_count": 35,
       "watched": false
     },
     "21162845": {
@@ -1161,7 +1250,7 @@
           "price": 2200.0
         }
       ],
-      "missing_count": 34,
+      "missing_count": 35,
       "watched": false
     },
     "21058414": {
@@ -1205,7 +1294,7 @@
           "price": 2080.0
         }
       ],
-      "missing_count": 43,
+      "missing_count": 44,
       "watched": false
     },
     "21320998": {
@@ -1249,7 +1338,7 @@
           "price": 2200.0
         }
       ],
-      "missing_count": 54,
+      "missing_count": 55,
       "watched": false
     },
     "21293048": {
@@ -1293,7 +1382,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 57,
+      "missing_count": 58,
       "watched": false
     },
     "20760211": {
@@ -1337,7 +1426,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 58,
+      "missing_count": 59,
       "watched": false
     },
     "20886788": {
@@ -1381,7 +1470,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 66,
+      "missing_count": 67,
       "watched": false
     },
     "20886610": {
@@ -1425,7 +1514,7 @@
           "price": 1798.0
         }
       ],
-      "missing_count": 67,
+      "missing_count": 68,
       "watched": false
     },
     "21280716": {
@@ -1469,7 +1558,7 @@
           "price": 1998.0
         }
       ],
-      "missing_count": 69,
+      "missing_count": 70,
       "watched": false
     },
     "20781220": {
@@ -1517,7 +1606,7 @@
           "price": 1798.0
         }
       ],
-      "missing_count": 70,
+      "missing_count": 71,
       "watched": false
     },
     "20685124": {
@@ -1561,7 +1650,7 @@
           "price": 1980.0
         }
       ],
-      "missing_count": 70,
+      "missing_count": 71,
       "watched": false
     },
     "20781205": {
@@ -1605,7 +1694,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 71,
+      "missing_count": 72,
       "watched": false
     },
     "20996205": {
@@ -1649,7 +1738,7 @@
           "price": 1998.0
         }
       ],
-      "missing_count": 86,
+      "missing_count": 87,
       "watched": false
     },
     "21101779": {
@@ -1693,7 +1782,7 @@
           "price": 1438.0
         }
       ],
-      "missing_count": 113,
+      "missing_count": 114,
       "watched": false
     },
     "20949418": {
@@ -1737,7 +1826,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 115,
+      "missing_count": 116,
       "watched": false
     },
     "21191500": {
@@ -1781,7 +1870,7 @@
           "price": 2388.0
         }
       ],
-      "missing_count": 119,
+      "missing_count": 120,
       "watched": false
     },
     "21155406": {
@@ -1825,7 +1914,7 @@
           "price": 2480.0
         }
       ],
-      "missing_count": 123,
+      "missing_count": 124,
       "watched": false
     },
     "20928460": {
@@ -1869,7 +1958,7 @@
           "price": 2388.0
         }
       ],
-      "missing_count": 123,
+      "missing_count": 124,
       "watched": false
     },
     "20927912": {
@@ -1913,7 +2002,7 @@
           "price": 2388.0
         }
       ],
-      "missing_count": 123,
+      "missing_count": 124,
       "watched": false
     },
     "20881560": {
@@ -1957,7 +2046,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 140,
+      "missing_count": 141,
       "watched": false
     },
     "20865841": {
@@ -2005,7 +2094,7 @@
           "price": 1999.0
         }
       ],
-      "missing_count": 147,
+      "missing_count": 148,
       "watched": false
     },
     "20854772": {
@@ -2049,7 +2138,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 151,
+      "missing_count": 152,
       "watched": false
     },
     "20841132": {
@@ -2093,7 +2182,7 @@
           "price": 2500.0
         }
       ],
-      "missing_count": 155,
+      "missing_count": 156,
       "watched": false
     },
     "20491125": {
@@ -2137,7 +2226,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 161,
+      "missing_count": 162,
       "watched": false
     },
     "21018013": {
@@ -2181,7 +2270,7 @@
           "price": 1999.0
         }
       ],
-      "missing_count": 164,
+      "missing_count": 165,
       "watched": false
     },
     "20801529": {
@@ -2225,7 +2314,7 @@
           "price": 1499.0
         }
       ],
-      "missing_count": 177,
+      "missing_count": 178,
       "watched": false
     },
     "20785444": {
@@ -2269,7 +2358,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 190,
+      "missing_count": 191,
       "watched": false
     },
     "20350164": {
@@ -2313,7 +2402,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 201,
+      "missing_count": 202,
       "watched": false
     },
     "20783598": {
@@ -2357,7 +2446,7 @@
           "price": 2498.0
         }
       ],
-      "missing_count": 205,
+      "missing_count": 206,
       "watched": false
     },
     "20760518": {
@@ -2401,7 +2490,7 @@
           "price": 1860.0
         }
       ],
-      "missing_count": 208,
+      "missing_count": 209,
       "watched": false
     },
     "20760541": {
@@ -2445,7 +2534,7 @@
           "price": 1798.0
         }
       ],
-      "missing_count": 208,
+      "missing_count": 209,
       "watched": false
     },
     "20746921": {
@@ -2489,7 +2578,7 @@
           "price": 1438.0
         }
       ],
-      "missing_count": 217,
+      "missing_count": 218,
       "watched": false
     },
     "20897088": {
@@ -2533,7 +2622,7 @@
           "price": 1458.0
         }
       ],
-      "missing_count": 223,
+      "missing_count": 224,
       "watched": false
     },
     "20739199": {
@@ -2581,7 +2670,7 @@
           "price": 2068.0
         }
       ],
-      "missing_count": 224,
+      "missing_count": 225,
       "watched": false
     },
     "20752411": {
@@ -2625,7 +2714,7 @@
           "price": 2198.0
         }
       ],
-      "missing_count": 230,
+      "missing_count": 231,
       "watched": false
     },
     "20722670": {
@@ -2669,7 +2758,7 @@
           "price": 1798.0
         }
       ],
-      "missing_count": 231,
+      "missing_count": 232,
       "watched": false
     },
     "20716764": {
@@ -2717,7 +2806,7 @@
           "price": 2068.0
         }
       ],
-      "missing_count": 235,
+      "missing_count": 236,
       "watched": false
     },
     "20712528": {
@@ -2773,7 +2862,7 @@
           "price": 2080.0
         }
       ],
-      "missing_count": 236,
+      "missing_count": 237,
       "watched": false
     },
     "20894069": {
@@ -2817,7 +2906,7 @@
           "price": 2500.0
         }
       ],
-      "missing_count": 239,
+      "missing_count": 240,
       "watched": false
     },
     "20509447": {
@@ -2861,7 +2950,7 @@
           "price": 2200.0
         }
       ],
-      "missing_count": 244,
+      "missing_count": 245,
       "watched": false
     },
     "20900824": {
@@ -2905,7 +2994,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 244,
+      "missing_count": 245,
       "watched": false
     },
     "20689723": {
@@ -2949,7 +3038,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 247,
+      "missing_count": 248,
       "watched": false
     },
     "20693722": {
@@ -2993,7 +3082,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 247,
+      "missing_count": 248,
       "watched": false
     },
     "20682666": {
@@ -3041,7 +3130,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 251,
+      "missing_count": 252,
       "watched": false
     },
     "20678527": {
@@ -3085,7 +3174,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 253,
+      "missing_count": 254,
       "watched": false
     },
     "20672500": {
@@ -3129,7 +3218,7 @@
           "price": 2500.0
         }
       ],
-      "missing_count": 257,
+      "missing_count": 258,
       "watched": false
     },
     "20679197": {
@@ -3173,7 +3262,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 266,
+      "missing_count": 267,
       "watched": false
     },
     "20639574": {
@@ -3217,7 +3306,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 273,
+      "missing_count": 274,
       "watched": false
     },
     "20638616": {
@@ -3261,7 +3350,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 275,
+      "missing_count": 276,
       "watched": false
     },
     "20633979": {
@@ -3309,7 +3398,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 277,
+      "missing_count": 278,
       "watched": false
     },
     "20615531": {
@@ -3353,7 +3442,7 @@
           "price": 2280.0
         }
       ],
-      "missing_count": 281,
+      "missing_count": 282,
       "watched": false
     },
     "20282066": {
@@ -3397,7 +3486,7 @@
           "price": 2498.0
         }
       ],
-      "missing_count": 289,
+      "missing_count": 290,
       "watched": false
     },
     "20788045": {
@@ -3441,7 +3530,7 @@
           "price": 1438.0
         }
       ],
-      "missing_count": 297,
+      "missing_count": 298,
       "watched": false
     },
     "20594634": {
@@ -3485,7 +3574,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 304,
+      "missing_count": 305,
       "watched": false
     },
     "20246875": {
@@ -3533,7 +3622,7 @@
           "price": 1750.0
         }
       ],
-      "missing_count": 311,
+      "missing_count": 312,
       "watched": false
     },
     "20568007": {
@@ -3577,7 +3666,7 @@
           "price": 1798.0
         }
       ],
-      "missing_count": 323,
+      "missing_count": 324,
       "watched": false
     },
     "20222621": {
@@ -3621,7 +3710,7 @@
           "price": 2098.0
         }
       ],
-      "missing_count": 325,
+      "missing_count": 326,
       "watched": false
     },
     "20555900": {
@@ -3665,7 +3754,7 @@
           "price": 2198.0
         }
       ],
-      "missing_count": 330,
+      "missing_count": 331,
       "watched": false
     },
     "20622268": {
@@ -3709,7 +3798,7 @@
           "price": 2498.0
         }
       ],
-      "missing_count": 347,
+      "missing_count": 348,
       "watched": false
     },
     "20523251": {
@@ -3753,7 +3842,7 @@
           "price": 2188.0
         }
       ],
-      "missing_count": 350,
+      "missing_count": 351,
       "watched": false
     },
     "20510021": {
@@ -3797,7 +3886,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 358,
+      "missing_count": 359,
       "watched": false
     },
     "20510910": {
@@ -3841,7 +3930,7 @@
           "price": 1980.0
         }
       ],
-      "missing_count": 358,
+      "missing_count": 359,
       "watched": false
     },
     "20526228": {
@@ -3885,7 +3974,7 @@
           "price": 2498.0
         }
       ],
-      "missing_count": 368,
+      "missing_count": 369,
       "watched": false
     },
     "20130917": {
@@ -3929,7 +4018,7 @@
           "price": 1798.0
         }
       ],
-      "missing_count": 380,
+      "missing_count": 381,
       "watched": false
     },
     "20474210": {
@@ -3973,7 +4062,7 @@
           "price": 1860.0
         }
       ],
-      "missing_count": 380,
+      "missing_count": 381,
       "watched": false
     },
     "20453800": {
@@ -4017,7 +4106,7 @@
           "price": 1680.0
         }
       ],
-      "missing_count": 382,
+      "missing_count": 383,
       "watched": false
     },
     "20472391": {
@@ -4061,7 +4150,7 @@
           "price": 2198.0
         }
       ],
-      "missing_count": 382,
+      "missing_count": 383,
       "watched": false
     },
     "20451125": {
@@ -4105,7 +4194,7 @@
           "price": 1998.0
         }
       ],
-      "missing_count": 393,
+      "missing_count": 394,
       "watched": false
     },
     "20450190": {
@@ -4149,7 +4238,7 @@
           "price": 1499.0
         }
       ],
-      "missing_count": 394,
+      "missing_count": 395,
       "watched": false
     },
     "20438638": {
@@ -4193,7 +4282,7 @@
           "price": 1860.0
         }
       ],
-      "missing_count": 402,
+      "missing_count": 403,
       "watched": false
     },
     "20428122": {
@@ -4237,7 +4326,7 @@
           "price": 1438.0
         }
       ],
-      "missing_count": 409,
+      "missing_count": 410,
       "watched": false
     },
     "20249750": {
@@ -4281,7 +4370,7 @@
           "price": 2280.0
         }
       ],
-      "missing_count": 413,
+      "missing_count": 414,
       "watched": false
     },
     "20420512": {
@@ -4325,7 +4414,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 417,
+      "missing_count": 418,
       "watched": false
     },
     "20420421": {
@@ -4369,7 +4458,7 @@
           "price": 1588.0
         }
       ],
-      "missing_count": 417,
+      "missing_count": 418,
       "watched": false
     }
   }
